@@ -1,4 +1,4 @@
-# Abhijeet Saraha — Academic Homepage
+# Abhijeet Saraha — Personal Website
 
 A static academic website built with HTML and CSS. No dependencies or build steps are required.
 
@@ -20,4 +20,4 @@ Open `index.html` in a browser, or from this folder run `python3 -m http.server 
 - `assets/profile.webp`: supplied photograph.
 - `.nojekyll`: lets GitHub Pages serve the files directly.
 
-Publication titles/links, talk links, CV, personal GitHub and Scholar links can be added when provided. The site intentionally does not disclose unpublished project-specific details or claim unconfirmed publication status.
+First iteration of personal website for 7001. I will add more information throughout the rest of the week. 
